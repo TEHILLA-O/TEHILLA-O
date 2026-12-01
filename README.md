@@ -25,13 +25,13 @@
 </div>
 
 ### Selected work
-I help UK teams cut repetitive ops work: data pipelines, RAG, experiment readouts, and internal tools through Omnific Hand and open case studies on GitHub.
+I help UK teams cut repetitive ops work: data pipelines, RAG, experiment readouts, and internal tools through Omnific Hand, with open case studies here on GitHub.
 
 I also publish an open Nigeria fintech and tech research dataset (disclosed funding, licences, and company directory) in [Nigeria Tech Landscape](https://github.com/TEHILLA-O/nigeria_tech_landscape).
 
 ### Current focus
 ML systems that ship · cheap scalable automation · SaaS security hardening  
-*Open to ML / automation collaborations · [LinkedIn](https://www.linkedin.com/in/tehilla-obanor/)*
+*Open to ML and automation collaborations · [LinkedIn](https://www.linkedin.com/in/tehilla-obanor/)*
 
 ### How I ship ML
 ```mermaid
@@ -51,8 +51,8 @@ flowchart LR
 | Project | What it is | Proof |
 | --- | --- | --- |
 | [Afterframe](https://afterframe.omnitest.dev/) | AI creative studio: image/video across multiple models | Live studio · [afterframe.omnitest.dev](https://afterframe.omnitest.dev/) |
-| [Visual Speech](https://github.com/TEHILLA-O/LIP_READ) | Visual speech from video/webcam (no audio) | Full-pipeline WER **25.7%** · model path **5.7%** |
-| [StayLab](https://github.com/TEHILLA-O/staylab) | Experiment analytics on real Airbnb London data + simulated A/B | SQL metrics · z-test readout · FastAPI + Next.js |
+| [Visual Speech](https://github.com/TEHILLA-O/LIP_READ) | Visual speech from video/webcam (no audio) | Full pipeline WER **25.7%** · model path **5.7%** |
+| [StayLab](https://github.com/TEHILLA-O/staylab) | Experiment analytics on real Airbnb London data + simulated A/B | SQL metrics · z test readout · FastAPI + Next.js |
 | [KnowledgeOps](https://github.com/TEHILLA-O/knowledgeops) | RAG with citations and knowledge gap tracking | **49** tests · **72%** coverage · MRR **0.625** |
 | [LocalFlow](https://github.com/TEHILLA-O/localflow) | n8n and Postgres automation, from lead to review | **10** workflows · Docker Compose case study |
 | [Opportunity Intelligence Engine](https://github.com/TEHILLA-O/opportunity_intelligence_engine) | Score commercial opportunities (no LLM) | pytest + Ruff · FastAPI · [Live demo](https://opportunity-intelligence-engine-iota.vercel.app) |
@@ -63,7 +63,7 @@ Full list → [cv.omnitest.dev](https://cv.omnitest.dev/)
 ### Live demos
 
 #### Afterframe: AI creative studio
-Image · Video · Multi-model orchestration
+Image · Video · Several models in one studio
 
 <p align="center">
   <img src="./assets/demo-afterframe-01.png" width="400" alt="Afterframe homepage hero with Pro Studio mock" />
@@ -93,7 +93,7 @@ Scan · Compare · CV builder
   <img src="./assets/demo-halocv-03.png" width="280" alt="HaloCV CV builder" />
 </p>
 
-<p align="center"><a href="https://for-the-students.vercel.app"><strong>Live demo →</strong></a></p>
+<p align="center"><a href="https://halocv.vercel.app"><strong>Live demo →</strong></a></p>
 
 #### Opportunity Intelligence: scored deal flow
 Dashboard · Pipeline runs
@@ -113,11 +113,11 @@ Overview · Executive charts
   <img src="./assets/demo-pmo-02.png" width="400" alt="PMO executive charts" />
 </p>
 
-<p align="center"><a href="https://pmo-dashbard.vercel.app"><strong>Live demo →</strong></a></p>
+<p align="center"><a href="https://pmo-dashboard-omni.vercel.app"><strong>Live demo →</strong></a></p>
 
 | Also live |  |
 | --- | --- |
-| 3D CV | [Live demo](https://3d-cv-blond.vercel.app) |
+| 3D CV | [Live demo](https://cv.omnitest.dev/) |
 
 ### Stack
 `Python` · `TypeScript` · `React` · `Node.js` · `PyTorch` · `Docker` · `PostgreSQL` · `Tailwind` · `n8n` · `FastAPI`
