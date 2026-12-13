@@ -1,16 +1,16 @@
 {
   "username": "tehilla-o",
-  "fetched_at": "2026-12-12T22:11:55.501824Z",
-  "total_contributions": 330,
-  "current_streak": 140,
-  "longest_streak": 140,
+  "fetched_at": "2026-12-13T21:37:22.923621Z",
+  "total_contributions": 327,
+  "current_streak": 141,
+  "longest_streak": 141,
   "best_day": {
     "date": "2026-11-01",
     "count": 9,
     "level": 4
   },
   "monthly_totals": {
-    "2025-12": 5,
+    "2025-12": 1,
     "2026-01": 0,
     "2026-02": 1,
     "2026-03": 15,
@@ -22,44 +22,9 @@
     "2026-09": 34,
     "2026-10": 33,
     "2026-11": 48,
-    "2026-12": 30
+    "2026-12": 31
   },
   "days": [
-    {
-      "date": "2025-12-07",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-08",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-09",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-10",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2025-12-11",
-      "count": 3,
-      "level": 2
-    },
-    {
-      "date": "2025-12-12",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-13",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-14",
       "count": 0,
@@ -1877,6 +1842,11 @@
     },
     {
       "date": "2026-12-12",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-13",
       "count": 1,
       "level": 1
     }
